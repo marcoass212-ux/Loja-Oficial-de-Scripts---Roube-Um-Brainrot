@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loja de Scripts - Roube Um Brainrot</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #1a1a1a, #2b2b2b); color: #f0f0f0; }
+    header { background: #ff4d4d; padding: 30px 20px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    header h1 { font-size: 2.5rem; color: #fff; text-shadow: 2px 2px #000; }
+    main { max-width: 900px; margin: 40px auto; padding: 20px; background: #2c2c2c; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.5); animation: fadeIn 1s ease-in-out; }
+    section { margin-bottom: 40px; }
+    h2 { color: #ffcc00; margin-bottom: 15px; font-size: 1.8rem; border-bottom: 2px solid #ffcc00; display: inline-block; padding-bottom: 5px; }
+    p { margin-bottom: 15px; line-height: 1.6; }
+    .qr-code { display: block; margin: 20px auto; width: 250px; height: 250px; border-radius: 15px; border: 3px solid #ffcc00; box-shadow: 0 5px 15px rgba(0,0,0,0.5); transition: transform 0.3s; }
+    .qr-code:hover { transform: scale(1.05); }
+    .instagram-btn { display: inline-block; background: #ff4d4d; color: #fff; padding: 18px 30px; font-weight: bold; font-size: 1.2rem; text-decoration: none; border-radius: 12px; transition: 0.3s; box-shadow: 0 5px 15px rgba(0,0,0,0.4); }
+    .instagram-btn:hover { background: #ff1a1a; transform: scale(1.05); box-shadow: 0 8px 20px rgba(0,0,0,0.6); }
+    .counter { text-align: center; font-size: 2rem; font-weight: bold; color: #00ffcc; margin: 20px 0; animation: fadeIn 1.5s ease-in-out; }
+    .script-buttons, .steal-buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+    .script-buttons button, .steal-buttons button { flex: 1 1 30%; padding: 12px; font-size: 1rem; border: none; border-radius: 8px; background: #333; color: #fff; cursor: pointer; transition: 0.3s; }
+    .script-buttons button:hover, .steal-buttons button:hover { background: #ff4d4d; transform: scale(1.05); }
+    .description { margin-top: 10px; padding: 10px; background: #444; border-radius: 8px; display: none; }
+    footer { text-align: center; padding: 20px; background: #111; margin-top: 40px; font-size: 0.9rem; color: #aaa; }
+
+    @keyframes fadeIn { from {opacity: 0; transform: translateY(20px);} to {opacity: 1; transform: translateY(0);} }
+
+    @media (max-width: 600px) {
+        header h1 { font-size: 2rem; }
+        h2 { font-size: 1.5rem; }
+        .instagram-btn { padding: 15px 20px; font-size: 1rem; }
+        .qr-code { width: 200px; height: 200px; }
+        .counter { font-size: 1.5rem; }
+        .script-buttons button, .steal-buttons button { flex: 1 1 45%; font-size: 0.9rem; }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Loja Oficial de Scripts - Roube Um Brainrot</h1>
+</header>
+
+<main>
+    <section>
+        <h2>💰 Pagamento</h2>
+        <p>Valor do produto: <strong>R$4,00</strong></p>
+        <p>Escaneie o QR Code abaixo para pagar via PIX:</p>
+        <img class="qr-code" src="https://api.qrserver.com/v1/create-qr-code/?data=00020126460014BR.GOV.BCB.PIX0124alisson.ass212@gmail.com52040000530398654044.005802BR5925Alisson%20de%20Oliveira%20da%20Si6009SAO%20PAULO62140510pDOzbbNeUv6304E757&size=250x250" alt="QR Code PIX">
+        <p>Após o pagamento, envie o comprovante para o nosso Instagram <strong>@buteco_do_steal.brainrot</strong> e o produto será enviado pelo instagram imediatamente.</p>
+    </section>
+
+    <section>
+        <h2>📜 Funções do Script</h2>
+        <div class="script-buttons">
+            <button onclick="showDesc('ESP BEST')">ESP BEST</button>
+            <button onclick="showDesc('ESP SECRET')">ESP SECRET</button>
+            <button onclick="showDesc('ESP BASE')">ESP BASE</button>
+            <button onclick="showDesc('ESP PLAYER')">ESP PLAYER</button>
+            <button onclick="showDesc('AIMBOT TEIA')">AIMBOT TEIA</button>
+            <button onclick="showDesc('STEAL MENU')">STEAL MENU</button>
+        </div>
+        <div class="description" id="desc"></div>
+    </section>
+
+    <section>
+        <h2>⚡ Funções do STEAL MENU</h2>
+        <div class="steal-buttons">
+            <button onclick="showDesc('AUTO LASER')">AUTO LASER</button>
+            <button onclick="showDesc('SPEED BOOST')">SPEED BOOST</button>
+            <button onclick="showDesc('3RD FLOOR 2025')">3RD FLOOR 2025</button>
+        </div>
+    </section>
+
+    <section class="counter-section">
+        <h2>📈 Clientes Satisfeitos</h2>
+        <div class="counter" id="salesCounter">0</div>
+        <p style="text-align:center;">Vendas realizadas até agora!</p>
+    </section>
+
+    <section style="text-align:center;">
+        <a href="https://www.instagram.com/buteco_do_steal.brainrot" target="_blank" class="instagram-btn">Visite nosso Instagram</a>
+    </section>
+</main>
+
+<footer>
+    &copy; 2025 Loja de Scripts - Roube Um Brainrot
+</footer>
+
+<script>
+    // Contador animado de vendas
+    let counter = document.getElementById('salesCounter');
+    let count = 0;
+    let target = 1250;
+    let increment = Math.ceil(target / 200);
+    function updateCounter() { count += increment; if(count > target) count = target; counter.innerText = count; if(count < target) requestAnimationFrame(updateCounter); }
+    updateCounter();
+
+    // Função para mostrar descrição das funções
+    function showDesc(funcName) {
+        const desc = document.getElementById('desc');
+        const descriptions = {
+            'ESP BEST': 'Destaca inimigos, objetos e itens de forma avançada.',
+            'ESP SECRET': 'Revela informações secretas no mapa.',
+            'ESP BASE': 'Mostra a base dos inimigos com detalhes.',
+            'ESP PLAYER': 'Destaca jogadores específicos.',
+            'AIMBOT TEIA': 'Auxilia na mira com precisão no alvo.',
+            'STEAL MENU': 'Menu completo para funções avançadas de roubo.',
+            'AUTO LASER': 'Ativa lasers automáticos para combate.',
+            'SPEED BOOST': 'Aumenta a velocidade do personagem temporariamente.',
+            '3RD FLOOR 2025': 'Permite acessar áreas secretas do terceiro andar.'
+        };
+        desc.innerText = descriptions[funcName] || '';
+        desc.style.display = 'block';
+    }
+</script>
+
+</body>
+</html>
